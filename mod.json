@@ -1,0 +1,11 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "yourname.nan-overlay",
+	"name": "NaN Overlay",
+	"version": "v0.1.0",
+	"developer": "yourname",
+	"description": "Shows NaN gd frame window counter frames over the pause menu."
+}
